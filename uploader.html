@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClutchCuts Uploader</title><meta name="description" content="ClutchCuts - GTA 6 guides and funny moments as Shorts on YouTube, Instagram and TikTok.">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><img src="assets/logo-256.png" alt="ClutchCuts logo"><b>ClutchCuts</b><a href="index.html">Home</a><a href="index.html#videos">Videos</a><a href="uploader.html">Uploader</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div></header>
+<main><div class="doc"><h1 style="color:#fff;margin-top:40px">ClutchCuts Uploader</h1>
+<p>ClutchCuts Uploader is a private desktop tool used only by the ClutchCuts owner. It publishes the owner's finished Shorts to the owner's own TikTok account, so the same video appears on YouTube, Instagram and TikTok without re-uploading by hand.</p>
+<h2>How it works</h2><ol class="steps">
+<li><b>Connect once.</b> The owner opens the TikTok authorization page (Login Kit, desktop flow with PKCE), signs in and approves access. The tool keeps the token on the owner's private server.</li>
+<li><b>Check the account.</b> Before each post the tool asks TikTok for the creator info (display name and allowed privacy options) and uses only the options TikTok returns.</li>
+<li><b>Publish.</b> The finished video is uploaded with its caption, hashtags and source credits through the Content Posting API.</li>
+<li><b>Confirm.</b> The tool checks the publish status until TikTok reports the post as complete, then logs the result.</li></ol>
+<h2>Permissions used</h2><ul><li><b>user.info.basic</b> - confirm the connected account.</li><li><b>video.publish</b> - post the owner's videos to the owner's profile.</li><li><b>video.upload</b> - send a video to the owner's TikTok drafts when the owner wants to finish it in the app.</li></ul>
+<p>The tool never reads, stores or posts anything for other users. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p></div></main>
+<footer><div class="foot"><span>© 2026 ClutchCuts</span><a href="https://www.youtube.com/@clutchcuts-m9m">YouTube</a><a href="https://www.instagram.com/clutchcutsgta/">Instagram</a><a href="uploader.html">ClutchCuts Uploader</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></div></footer></body></html>
